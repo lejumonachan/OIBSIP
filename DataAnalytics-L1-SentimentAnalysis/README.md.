@@ -1,1 +1,56 @@
+# Sentiment Analysis of IMDb Movie Reviews
 
+## Project Overview
+This project uses Natural Language Processing (NLP) and Machine Learning to classify IMDb movie reviews as positive or negative.
+
+The objective is to understand customer opinions from text reviews and automatically identify their sentiment.
+
+## Dataset
+- Dataset: IMDb Movie Reviews
+- Source: [Hugging Face – IMDb Dataset](https://huggingface.co/datasets/stanfordnlp/imdb)
+- Training records: 25,000
+- Testing records: 25,000
+- Sentiment labels:
+  - 0 – Negative
+  - 1 – Positive
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- NLTK
+- Scikit-learn
+- TF-IDF Vectorization
+
+## Project Workflow
+1. Dataset loading and exploration
+2. Text cleaning and preprocessing
+3. Feature extraction using TF-IDF
+4. Model training using Logistic Regression
+5. Model evaluation
+6. Confusion matrix visualization
+7. Testing with custom movie reviews
+
+## Model Evaluation
+The model was evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+See the evaluation files in the output ZIP for the actual results.
+
+## Project Files
+- `Sentiment_Analysis.ipynb` – Complete Google Colab notebook
+- `Sentiment_Analysis_Outputs.zip` – Saved model, vectorizer and evaluation results
+
+## Conclusion
+This project demonstrates how NLP and machine learning can be used to analyse movie reviews and classify opinions into positive and negative sentiments.
+
+## Internship
+Oasis Infobyte – Data Analytics Internship
+
+## Author
+Leju Monachan
