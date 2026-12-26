@@ -1,1 +1,65 @@
 
+# House Price Prediction Using Machine Learning
+
+## Project Overview
+This project uses machine learning regression algorithms to predict median house values based on housing-related features.
+
+The objective is to analyse housing data, identify important factors and build a model that can estimate house values.
+
+## Dataset
+- Dataset: California Housing Dataset
+- Source: Scikit-learn
+- Total records: 20,640
+- Input features: 8
+- Target variable: MedHouseVal
+
+The target represents median house value in units of $100,000.
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Machine Learning Algorithms
+1. Linear Regression
+2. Random Forest Regression
+
+## Project Workflow
+1. Dataset loading
+2. Data exploration and analysis
+3. Correlation analysis
+4. Data visualization
+5. Train-test splitting
+6. Model training
+7. Model evaluation
+8. Feature importance analysis
+9. House price prediction
+
+## Model Evaluation
+The models were evaluated using:
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+**Best-performing model:** Random Forest Regression
+
+**R² Score:** 0.8051
+
+## Project Files
+- `House_Price_Prediction.ipynb` – Complete project notebook
+- `House_Price_Prediction_Outputs.zip` – Saved models, evaluation reports and graphs
+
+## Conclusion
+Random Forest Regression performed better than Linear Regression on the test dataset, achieving an R² score of 0.8051.
+
+The project demonstrates how machine learning can be applied to housing data to estimate median house values.
+
+## Internship
+Oasis Infobyte – Data Analytics Internship
+
+## Author
+Leju Monachan
